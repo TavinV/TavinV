@@ -6,51 +6,6 @@
 
 Trabalho com sistemas financeiros em produção na Maquinacode e sou fundador da Flauzino Sistemas, onde desenvolvo produtos próprios de reconhecimento facial e gestão de RH. Atuo da definição da arquitetura à implementação e manutenção.
 
-## Produtos
-
-<br>
-
-<p align="center">
-  <a href="https://github.com/TavinV/Genus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/genus-dark.svg"><img src="assets/genus-light.svg" width="250" alt="Genus"></picture></a>
-</p>
-
-<p align="center"><b>SaaS de gestão de RH com ponto eletrônico por reconhecimento facial</b></p>
-
-<p align="center">Plataforma multiempresa para jornada de trabalho, com ponto REP-P, escalas, banco de horas, férias e fechamento do mês. Cada marcação recebe número sequencial e hash encadeado ao registro anterior.</p>
-
-<p align="center">Vencedora do Startup Challenge UMC 2026<br><a href="https://github.com/TavinV/Genus">Ver repositório</a></p>
-
-<br>
-
-<p align="center">
-  <a href="https://visage.app.br/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/visage-dark.svg"><img src="assets/visage-light.svg" width="250" alt="Visage"></picture></a>
-</p>
-
-<p align="center"><b>SaaS de reconhecimento facial para chamadas escolares</b></p>
-
-<p align="center">Plataforma multiempresa que registra a presença dos alunos por identificação biométrica, com prova de vida, anti-spoofing e baixa latência. É a origem do motor facial usado na Genus.</p>
-
-<p align="center"><a href="https://visage.app.br/">Acessar o site</a></p>
-
-<br>
-
-## Reconhecimento facial
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/reconhecimento-facial-dark.png">
-  <img src="assets/reconhecimento-facial-light.png" width="46%" align="left" alt="Retrato de Otávio Vinícius em malha facial formada por caracteres">
-</picture>
-
-**Desenvolvo soluções de reconhecimento facial há mais de um ano**, da captura na câmera à decisão de identidade. Esse trabalho sustenta o Visage, na chamada escolar, e a Genus, no ponto eletrônico.
-
-O motor detecta o rosto, verifica se há uma pessoa real diante da câmera e compara embeddings com InsightFace (SCRFD e ArcFace) e MiniFASNet, sobre ONNX Runtime.
-
-No [benchmark da Genus](https://github.com/TavinV/Genus/blob/main/docs/benchmark.md), em uma VPS de 1 vCPU, identificar um rosto entre 240 candidatos levou 101 ms na mediana e 128 ms no p95, com rede e upload incluídos.
-
-Biometria é dado pessoal sensível, e a LGPD orienta a arquitetura dos dois produtos: consentimento registrado antes do cadastro, embeddings cifrados com AES-256-GCM, decifrados apenas em memória, e uma chave de criptografia por empresa. No Visage, revogar o consentimento apaga a biometria.
-
-<br clear="left">
-
 ## Experiência
 
 **Maquinacode** · Desenvolvedor full stack<br>
@@ -58,6 +13,50 @@ Desenvolvimento e manutenção de sistemas financeiros em produção, do banco d
 
 **Flauzino Sistemas** · Fundador<br>
 Arquitetura e desenvolvimento de produtos de reconhecimento facial. Respondo pelas decisões técnicas do Visage e da Genus, do motor biométrico em Python às APIs, filas e aplicações web.
+
+## Reconhecimento facial
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/reconhecimento-facial-dark.png">
+  <img src="assets/reconhecimento-facial-light.png" width="36%" align="left" alt="Retrato de Otávio Vinícius em malha facial formada por caracteres">
+</picture>
+
+**Há mais de um ano crio soluções de reconhecimento facial** para empresas e escolas, do controle de presença ao ponto eletrônico.
+
+**Conformidade com a LGPD.** A privacidade faz parte do produto desde o início: consentimento antes do cadastro, dados biométricos criptografados e informações de cada cliente isoladas.
+
+**Detecção de fraude autoral.** Sistemas próprios distinguem uma pessoa real de uma foto ou de uma tela diante da câmera.
+
+**Baixíssima latência.** A identificação leva cerca de [um décimo de segundo](https://github.com/TavinV/Genus/blob/main/docs/benchmark.md).
+
+**Flexibilidade.** Roda em qualquer dispositivo com câmera e navegador, sem equipamento dedicado.
+
+<br clear="left">
+
+## Produtos
+
+<a href="https://github.com/TavinV/Genus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/genus-dark.svg"><img src="assets/genus-light.svg" width="150" alt="Genus"></picture></a>
+
+**SaaS de gestão de RH com ponto eletrônico por reconhecimento facial.**<br>
+Vencedora do Startup Challenge UMC 2026.
+
+A Genus foi criada para empresas que ainda controlam a jornada em planilha, papel ou relógio mecânico. Um celular, tablet ou computador com câmera vira relógio de ponto, sem aparelho dedicado: o colaborador é reconhecido pelo rosto e a marcação chega ao RH.
+
+No portal web, o RH cuida de escalas, banco de horas, atestados, férias e fechamento do mês, e o colaborador consulta o próprio espelho de ponto. As marcações originais nunca são editadas ou apagadas, e cada uma fica encadeada à anterior, o que torna qualquer adulteração detectável.
+
+[Ver repositório](https://github.com/TavinV/Genus)
+
+<br>
+
+<a href="https://visage.app.br/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/visage-dark.svg"><img src="assets/visage-light.svg" width="150" alt="Visage"></picture></a>
+
+**SaaS de reconhecimento facial para chamadas escolares.**
+
+O Visage substitui a chamada manual: a escola usa um celular ou tablet que já tem, o aluno é identificado pelo rosto e a presença é registrada em segundos. O professor recupera tempo de aula, e a escola acompanha a frequência com dados confiáveis.
+
+A plataforma confere se há uma pessoa real diante da câmera, para evitar presenças registradas com foto ou vídeo. Cada escola tem os dados isolados das demais. Foi do Visage que nasceu o motor facial da Genus.
+
+[Acessar o site](https://visage.app.br/)
 
 ## Áreas de atuação
 
@@ -112,7 +111,3 @@ Concluído em 2025, com nota máxima.
 <img src="assets/claude-code.svg" width="56" align="left" alt="Mascote do Claude Code">
 
 Utilizo ferramentas de IA, especialmente Claude Code, como apoio à implementação, testes, revisão e documentação. As decisões arquiteturais, validações e responsabilidade técnica permanecem minhas.
-
-<br clear="left">
-
-<sub>Gopher criado por <a href="https://go.dev/blog/gopher">Renée French</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), em versão monocromática do <a href="https://github.com/devicons/devicon">Devicon</a>.</sub>
