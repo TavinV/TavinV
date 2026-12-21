@@ -16,7 +16,7 @@ Sou desenvolvedor full stack na **MaquinaBot**, onde trabalho em sistemas financ
 
 ## Especialidades
 
-| | |
+| Área | O que entrego |
 |:--|:--|
 | **Sistemas financeiros** | Back-ends em produção, com transações atômicas e consistência garantida no banco. |
 | **Reconhecimento facial** | Detecção, identificação e prova de vida com InsightFace e ONNX Runtime, servidos em FastAPI. |
