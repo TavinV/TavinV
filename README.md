@@ -45,7 +45,9 @@ Trabalho com sistemas financeiros em produção na Maquinacode e sou fundador da
 
 O motor detecta o rosto, verifica se há uma pessoa real diante da câmera e compara embeddings com InsightFace (SCRFD e ArcFace) e MiniFASNet, sobre ONNX Runtime.
 
-Biometria é dado pessoal sensível, e a LGPD orienta a arquitetura dos dois produtos: consentimento registrado antes do cadastro, embeddings cifrados com AES-256-GCM e uma chave de criptografia por empresa. No Visage, revogar o consentimento apaga a biometria.
+No [benchmark da Genus](https://github.com/TavinV/Genus/blob/main/docs/benchmark.md), em uma VPS de 1 vCPU, identificar um rosto entre 240 candidatos levou 101 ms na mediana e 128 ms no p95, com rede e upload incluídos.
+
+Biometria é dado pessoal sensível, e a LGPD orienta a arquitetura dos dois produtos: consentimento registrado antes do cadastro, embeddings cifrados com AES-256-GCM, decifrados apenas em memória, e uma chave de criptografia por empresa. No Visage, revogar o consentimento apaga a biometria.
 
 <br clear="left">
 
