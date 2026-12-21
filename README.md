@@ -1,6 +1,6 @@
 # Otávio Vinícius
 
-**Engenheiro de software full stack, com foco em backend**
+## **Engenheiro de software full stack, com foco em backend**
 
 [LinkedIn](https://linkedin.com/in/otavioviniciusflauzino) · [Flauzino Sistemas](https://flauzinosistemas.com.br/) · [Visage](https://visage.app.br/) · [Genus](https://github.com/TavinV/Genus) · [E&#8209;mail](mailto:otavioviniciusads@gmail.com)
 
