@@ -1,68 +1,64 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Otávio Vinícius. Engenharia de software full stack. Especialidades: sistemas financeiros, reconhecimento facial, arquitetura de back-end, segurança e LGPD.">
+</picture>
 
-# Otávio Vinícius
- 
-**Desenvolvedor Full Stack · Sistemas financeiros & Reconhecimento Facial**
- 
-Fundador da [Flauzino Sistemas](https://flauzinosistemas.com.br) · Criador do [Visage](https://visage.app.br) · Mogi das Cruzes, SP 🇧🇷
- 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/otavioviniciusflauzino)
-[![Flauzino](https://img.shields.io/badge/Flauzino_Sistemas-111827?style=for-the-badge&logo=googlechrome&logoColor=white)](https://flauzinosistemas.com.br)
-[![Visage](https://img.shields.io/badge/Visage-4595FF?style=for-the-badge&logo=vercel&logoColor=white)](https://visage.app.br)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:otavioviniciusads@gmail.com)
- 
-</div>
+<p align="center">
+  <br>
+  <a href="https://linkedin.com/in/otavioviniciusflauzino"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://flauzinosistemas.com.br"><b>Flauzino Sistemas</b></a> &nbsp;·&nbsp;
+  <a href="https://visage.app.br"><b>Visage</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/TavinV/Genus"><b>Genus</b></a> &nbsp;·&nbsp;
+  <a href="mailto:otavioviniciusads@gmail.com"><b>E-mail</b></a>
+</p>
 
- 
-## Sobre
- 
-Construo sistemas onde erro custa dinheiro e confiança: back-ends financeiros em produção e soluções de reconhecimento facial para autenticação, controle de acesso e presença. Gosto de arquitetura limpa, segurança desde o início e código que se sustenta em produção.
- 
-## Foco atual
- 
-Trabalho como Full Stack na **MaquinaBot**, em sistemas financeiros com Node.js, Fastify, PostgreSQL e Next.js. Em paralelo, desenvolvo o **Visage** pela **Flauzino Sistemas**, uma plataforma de chamada escolar por reconhecimento facial. Estudo Engenharia de Software na UMC e aprofundo SQL avançado, arquitetura e design patterns.
- 
-## Projeto em destaque
- 
-**[Visage](https://visage.app.br)** — presença escolar por reconhecimento facial, com resposta em menos de 200 ms, anti-spoofing e privacidade de dados (LGPD) pensados desde a arquitetura. `Python` `FastAPI` `InsightFace` `PostgreSQL` `Redis` `Docker`
- 
+Sou desenvolvedor full stack na **MaquinaBot**, onde trabalho em sistemas financeiros com Node.js, Fastify, PostgreSQL e Next.js. Fundei a **[Flauzino Sistemas](https://flauzinosistemas.com.br)** e crio produtos de reconhecimento facial para presença, ponto e controle de acesso. Moro em Mogi das Cruzes, SP.
+
+## Especialidades
+
+| | |
+|:--|:--|
+| **Sistemas financeiros** | Back-ends em produção, com transações atômicas e consistência garantida no banco. |
+| **Reconhecimento facial** | Detecção, identificação e prova de vida com InsightFace e ONNX Runtime, servidos em FastAPI. |
+| **Arquitetura de back-end** | APIs e workers separados por responsabilidade, filas com outbox e isolamento entre empresas. |
+| **Segurança e LGPD** | Biometria cifrada, acesso por papel e registros com hash encadeado, que revela qualquer alteração. |
+
+## Genus, minha startup
+
+<a href="https://github.com/TavinV/Genus"><img src="assets/genus.svg" width="100%" alt="Genus: RH com ponto eletrônico por reconhecimento facial. Fluxo da batida: totem, collector-api, fila Valkey, rep-core e PostgreSQL."></a>
+
+O **[Genus](https://github.com/TavinV/Genus)** é um SaaS de RH para empresas que ainda controlam a jornada em planilha, papel ou relógio mecânico. Um celular, tablet ou computador com câmera reconhece o colaborador, e o RH cuida de escalas, banco de horas, atestados, férias e fechamento do mês em um portal web.
+
+- **Marcação preservada:** cada batida recebe um número sequencial e um hash ligado ao anterior. Nenhuma tela edita ou apaga o registro original.
+- **Fila sem perda:** o PostgreSQL é a fonte da verdade, e o que ficar pendente é republicado.
+- **Regulação desde o projeto:** a arquitetura parte da Portaria MTP 671/2021 (REP-P) e da LGPD.
+
+O produto está em desenvolvimento e tem pitch para o Startup Challenge UMC 2026.
+
+`TypeScript` `Fastify` `Next.js` `PostgreSQL` `BullMQ` `Python` `FastAPI` `InsightFace` `Docker`
+
+### Visage
+
+O **[Visage](https://visage.app.br)** faz a chamada escolar por reconhecimento facial, com resposta em menos de 200 ms e anti-spoofing. O motor facial do Genus nasceu nele.
+
+`Python` `FastAPI` `InsightFace` `PostgreSQL` `Redis` `Docker`
+
 ## Stack
- 
-**Backend** &nbsp;
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white)
-![Fastify](https://img.shields.io/badge/fastify-%23000000.svg?style=flat-square&logo=fastify&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi)
- 
-**Frontend** &nbsp;
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next-black?style=flat-square&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white)
- 
-**Dados** &nbsp;
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=flat-square&logo=redis&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white)
- 
-**IA & Visão Computacional** &nbsp;
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=flat-square&logo=opencv&logoColor=white)
-![ONNX](https://img.shields.io/badge/ONNX-%23005CED.svg?style=flat-square&logo=onnx&logoColor=white)
- 
-**Infra & Qualidade** &nbsp;
-![Docker](https://img.shields.io/badge/docker-%232496ED.svg?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=flat-square&logo=nginx&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github_actions-%232671E5.svg?style=flat-square&logo=githubactions&logoColor=white)
-![Jest](https://img.shields.io/badge/jest-%23C21325.svg?style=flat-square&logo=jest&logoColor=white)
- 
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Back-end: Go, Node.js, Fastify, Python, FastAPI. Front-end: TypeScript, React, Next.js, Tailwind. Dados e visão: PostgreSQL, Redis, MongoDB, OpenCV, ONNX. Infra e qualidade: Docker, Nginx, GitHub Actions, Jest, Vitest, Postman.">
+</picture>
+
+## Uso de ferramentas de IA
+
+<img src="assets/ia.svg" width="100%" alt="Mascote do Claude Code descendo de paraquedas ao lado das etapas: especificar, implementar, verificar e decidir.">
+
+Uso o **Claude Code** todos os dias para ganhar produtividade em implementação, testes, revisão e documentação. As convenções de cada projeto ficam versionadas no repositório, como no [`CLAUDE.md` do Genus](https://github.com/TavinV/Genus/blob/main/CLAUDE.md), e o código gerado passa pelos mesmos testes e pelo mesmo CI que o meu.
+
 ## Formação
- 
-Técnico em Desenvolvimento de Sistemas, SENAI Nami Jafet (2025, nota máxima) · Engenharia de Software, UMC (cursando)
- 
----
- 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=TavinV&theme=dracula&hide_border=true&include_all_commits=true&count_private=false" height="150" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TavinV&theme=dracula&hide_border=true&layout=compact" height="150" alt="Top languages" />
-</div>
- 
+
+**Engenharia de Software**, UMC (cursando)<br>
+**Técnico em Desenvolvimento de Sistemas**, SENAI Nami Jafet (2025, nota máxima)
+
+<sub>Gopher do Go criado por <a href="https://reneefrench.blogspot.com/">Renée French</a>, em vetor de <a href="https://github.com/golang-samples/gopher-vector">Takuya Ueda</a> (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>). O mascote do Claude Code é da Anthropic.</sub>
