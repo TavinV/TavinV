@@ -8,26 +8,46 @@ Trabalho com sistemas financeiros em produção na Maquinacode e sou fundador da
 
 ## Produtos
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <br>
-      <a href="https://github.com/TavinV/Genus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/genus-dark.svg"><img src="assets/genus-light.svg" width="188" alt="Genus"></picture></a>
-      <p>Plataforma SaaS de gestão de RH e jornada de trabalho, com reconhecimento facial e ponto eletrônico REP-P.</p>
-      <p>Vencedora do Startup Challenge UMC 2026.</p>
-      <p><a href="https://github.com/TavinV/Genus">Ver repositório</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <br>
-      <a href="https://visage.app.br/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/visage-dark.svg"><img src="assets/visage-light.svg" width="188" alt="Visage"></picture></a>
-      <p>Plataforma de reconhecimento facial para automatização de chamadas escolares, com identificação biométrica e anti-spoofing.</p>
-      <p>Origem do motor facial usado na Genus.</p>
-      <p><a href="https://visage.app.br/">Acessar o site</a></p>
-    </td>
-  </tr>
-</table>
+<br>
 
-Na Genus, cada marcação recebe um número sequencial e um hash encadeado ao registro anterior. O PostgreSQL é a fonte da verdade e a fila só transporta: o que fica pendente é republicado. O desenho completo está na [documentação de arquitetura](https://github.com/TavinV/Genus/blob/main/docs/architecture/02-arquitetura.md).
+<p align="center">
+  <a href="https://github.com/TavinV/Genus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/genus-dark.svg"><img src="assets/genus-light.svg" width="250" alt="Genus"></picture></a>
+</p>
+
+<p align="center"><b>SaaS de gestão de RH com ponto eletrônico por reconhecimento facial</b></p>
+
+<p align="center">Plataforma multiempresa para jornada de trabalho, com ponto REP-P, escalas, banco de horas, férias e fechamento do mês. Cada marcação recebe número sequencial e hash encadeado ao registro anterior.</p>
+
+<p align="center">Vencedora do Startup Challenge UMC 2026<br><a href="https://github.com/TavinV/Genus">Ver repositório</a></p>
+
+<br>
+
+<p align="center">
+  <a href="https://visage.app.br/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/visage-dark.svg"><img src="assets/visage-light.svg" width="250" alt="Visage"></picture></a>
+</p>
+
+<p align="center"><b>SaaS de reconhecimento facial para chamadas escolares</b></p>
+
+<p align="center">Plataforma multiempresa que registra a presença dos alunos por identificação biométrica, com prova de vida, anti-spoofing e baixa latência. É a origem do motor facial usado na Genus.</p>
+
+<p align="center"><a href="https://visage.app.br/">Acessar o site</a></p>
+
+<br>
+
+## Reconhecimento facial
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/reconhecimento-facial-dark.png">
+  <img src="assets/reconhecimento-facial-light.png" width="46%" align="left" alt="Retrato de Otávio Vinícius em malha facial formada por caracteres">
+</picture>
+
+**Desenvolvo soluções de reconhecimento facial há mais de um ano**, da captura na câmera à decisão de identidade. Esse trabalho sustenta o Visage, na chamada escolar, e a Genus, no ponto eletrônico.
+
+O motor detecta o rosto, verifica se há uma pessoa real diante da câmera e compara embeddings com InsightFace (SCRFD e ArcFace) e MiniFASNet, sobre ONNX Runtime.
+
+Biometria é dado pessoal sensível, e a LGPD orienta a arquitetura dos dois produtos: consentimento registrado antes do cadastro, embeddings cifrados com AES-256-GCM e uma chave de criptografia por empresa. No Visage, revogar o consentimento apaga a biometria.
+
+<br clear="left">
 
 ## Experiência
 
@@ -46,15 +66,6 @@ Arquitetura e desenvolvimento de produtos de reconhecimento facial. Respondo pel
 **Segurança e LGPD.** Autenticação, controle de acesso por papéis, criptografia de dados biométricos e trilhas de auditoria.
 
 **Engenharia de software.** Organização de código, testes automatizados, CI/CD, revisão e manutenção de sistemas em produção.
-
-**Reconhecimento facial e visão computacional.** Detecção, alinhamento, extração de embeddings e identificação com InsightFace e ONNX Runtime, com prova de vida e anti-spoofing em fluxos de baixa latência.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/geometria-facial-dark.svg">
-  <img src="assets/geometria-facial-light.svg" width="100%" alt="Malha facial em vista frontal e de perfil, e contornos com cinco pontos de alinhamento: olhos, nariz e cantos da boca.">
-</picture>
-
-<sub>Malha facial de referência, de frente e de perfil, e contornos com os cinco pontos de alinhamento: olhos, nariz e cantos da boca.</sub>
 
 ## Stack
 
@@ -102,4 +113,4 @@ Utilizo ferramentas de IA, especialmente Claude Code, como apoio à implementaç
 
 <br clear="left">
 
-<sub>Gopher criado por <a href="https://go.dev/blog/gopher">Renée French</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), em versão monocromática do <a href="https://github.com/devicons/devicon">Devicon</a>. Malha facial do <a href="https://github.com/google-ai-edge/mediapipe">MediaPipe</a> (Apache 2.0).</sub>
+<sub>Gopher criado por <a href="https://go.dev/blog/gopher">Renée French</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), em versão monocromática do <a href="https://github.com/devicons/devicon">Devicon</a>.</sub>
